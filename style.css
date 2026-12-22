@@ -1,0 +1,150 @@
+html {
+  *{box-sizing:border-box}
+:root{--ink:#04393c;--orange:#cc480e;--paper:#fdf7ed;--serif:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif}
+html{scroll-behavior:smooth}
+body{margin:auto;max-width:1600px;color:var(--ink);font:500 min(1.65vw,26px)/1.5 "Microsoft JhengHei",sans-serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{border:0;background:none;padding:0;font:inherit}
+img,svg{display:block;width:100%}
+svg{stroke:currentColor;fill:none;stroke-width:1.6;stroke-linejoin:round}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,strong{font-family:var(--serif);line-height:1.13}
+h2{font-size:4em}
+header,nav,.tools,.hero,.product,.pager,.label,.heading,.video,#news,#news a,#brands,footer,.social{display:flex;align-items:center;justify-content:space-between}
+header{padding:.38em 1.6em;font-weight:bold}
+.logo{width:7.2em}
+#menu{width:59%}
+.tools{border-left:1px solid #999;gap:1em;padding-left:2em}
+.tools svg{width:1.45em}
+#toggle{display:none}
+header a:hover,.tools button:hover,#news a:hover,.heading a:hover{color:var(--orange)}
+.hero{background:#ffedae}
+.copy{width:41.2%;position:relative;padding-left:4%}
+.copy i{position:absolute;right:9%;top:-2%;width:17%;aspect-ratio:1;border-radius:50%;background:repeating-conic-gradient(#ee540e 0deg 4deg,transparent 4deg 22.5deg)}
+h1{font-size:4.85em;letter-spacing:-.015em;white-space:nowrap}
+#photo{width:58.8%;aspect-ratio:1;object-fit:cover;object-position:top}
+.product{justify-content:center;gap:8%;height:13.5em;margin:1em 0 1.6em}
+.product img{width:24%;height:100%;object-fit:contain;border-radius:14%}
+strong{display:block;font-size:1.45em;padding-left:1em;border-left:1px solid;line-height:1.3}
+#explore{display:block;background:var(--ink);color:white;padding:.45em 1.5em;border-radius:3em;margin-top:1.4em;font-size:1.32em}
+.pager{width:70%;margin-left:4%;font:1.28em Georgia}
+.pager button{width:1.45em;height:1.45em;border:1px solid;border-radius:50%;font:1.2em/1 sans-serif}
+.pager b,.label{color:var(--orange)}
+.pager button:hover,#explore:hover{background:var(--orange);color:white}
+#categories,footer{background:var(--ink);color:white}
+#categories{padding:1.2em 0}
+#categories a{text-align:center;flex:1;position:relative;font-size:1.11em;letter-spacing:.08em}
+#categories a+a:before{content:"";position:absolute;left:0;top:12%;height:74%;border-left:1px solid #ffffff99}
+#categories svg{height:3em;margin-bottom:.3em}
+#categories a:hover,footer a:hover{color:#ffda84}
+#collection{background:var(--paper);padding:1.7em 1em}
+.label,.heading{margin:0 2.5% .7em}
+.label{letter-spacing:.15em;font-weight:bold}
+.label:after{content:"";flex:1;border-top:1px solid;margin-left:1em}
+.heading a{font-size:1.15em;border-bottom:1px solid}
+.grid{display:grid;grid-template-columns:1.11fr 1fr;gap:.85em;grid-template-rows:1.07fr 1fr;aspect-ratio:1.97}
+.grid a:first-child{grid-row:span 2}
+.grid a,#brands a,.video a{overflow:hidden;min-height:0}
+.grid img,#brands img,.video img{height:100%;transition:transform .4s}
+.grid a:hover img,#brands a:hover img,.video a:hover img{transform:scale(1.035)}
+.video{background:#bde6ef;padding:1.2em 3.5%}
+.video a{width:64%}
+.video h2{margin-bottom:.35em}
+h3{font-size:2.2em;margin-bottom:.4em}
+h3:before{content:"";display:block;width:70%;border-top:1px solid;margin-bottom:.5em}
+.video p{font-size:1.1em}
+#news{padding:1.2em 3.7%}
+#news h2{font-size:3.6em}
+#news div{width:68%;padding-left:4%;border-left:1px solid #aaa}
+#news a{gap:1em;justify-content:start;border-bottom:1px solid #ddd;padding:.65em 0;color:#252525}
+time{padding-right:1em;border-right:1px solid #aaa}
+#news a:after{content:"→";margin-left:auto;color:var(--orange)}
+#brands{gap:.8em;padding:.8em}
+#brands a{flex:1}
+footer{padding:2.2em 1.2em;text-align:center;font-size:.85em}
+footer>div{border-left:1px solid #ffffffab;padding:0 2%;flex:auto}
+footer .logo{background:white;border-radius:.7em;padding:1em;width:11.7em;margin-right:2em}
+.tel{display:block;font-size:1.6em}
+.links{display:grid;grid-template-columns:auto auto;text-align:left;gap:.4em}
+.social{margin-top:1.8em;gap:.45em}
+.social a{display:grid;place-items:center;width:2.5em;aspect-ratio:1;border-radius:50%;font-weight:bold;background:#11ae45}
+.social a:nth-child(2){background:#2276dd}
+.social a:nth-child(3){background:linear-gradient(45deg,orange,#d53291)}
+.social a:nth-child(4){background:black}
+.social a:last-child{background:#eb1431}
+dialog{width:min(92%,460px);border:0;border-radius:16px;padding:26px;color:inherit;font-size:18px}
+dialog::backdrop{background:#002528aa}
+dialog button{float:right;font-size:24px}
+input{width:100%;padding:12px;font-size:16px;margin:16px 0}
+#results a{display:block;padding:8px;border-bottom:1px solid #ddd}
+#results a:hover{background:var(--paper)}
+@media(max-width:700px){
+header{font-size:14px;padding:8px 4%;position:relative}
+.tools{border:0;padding:0}
+#toggle{display:block;font-size:20px}
+#menu{display:none;position:absolute;inset:100% 0 auto;background:white;width:100%;z-index:2;padding:16px;gap:16px}
+#menu.open{display:flex;flex-direction:column}
+.hero,.video,#news,#brands{flex-direction:column}
+.copy{width:100%;padding:6% 5%;font-size:2.15em}
+.copy i{top:7%}
+#photo{width:100%;aspect-ratio:1.24}
+#categories{flex-wrap:wrap;justify-content:center;font-size:12px;row-gap:16px}
+#categories a{flex:0 0 25%}
+#categories a:nth-child(5):before{display:none}
+.heading a,.label{font-size:12px}
+.grid{display:flex;flex-direction:column;aspect-ratio:auto;gap:10px}
+.grid img{height:auto}
+.video,#news{align-items:start;padding:16px;gap:14px}
+.video a,#news div,#brands a{width:100%}
+.video div{font-size:10px}
+.video h2{font-size:26px}
+.video p,#news a{font-size:14px}
+#news div{border:0;padding:0}
+#news a{gap:8px}
+time{font-size:12px;padding-right:6px}
+footer{display:grid;grid-template-columns:1fr 1.2fr;gap:18px 4px;font-size:11px}
+footer>div{border:0}
+footer .logo{margin:auto;width:9em}
+.social{justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+/* 商品分類列 */
+#categories {
+  background-color: #04393c !important;
+  color: #ffffff !important;
+}
+
+#categories a {
+  color: #ffffff !important;
+}
+
+#categories svg {
+  stroke: #ffffff;
+}
+
+/* 日常選物背景 */
+#collection {
+  background-color: #fdf7ed !important;
+}
+
+/* 全站文字顏色 */
+body {
+  color: #04393c;
+}
+
+/* 橘色小標題 */
+.label {
+  color: #cc480e !important;
+}
+
+/* 頁尾 */
+footer {
+  background-color: #04393c !important;
+  color: white;
+}
